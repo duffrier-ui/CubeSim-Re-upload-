@@ -40,3 +40,6 @@ Conclusion This project shows that a Rubik’s Cube can be accurately modeled an
 The FSM-based control structure keeps the system organized and makes it straightforward to add new features in the future.
 
 Citations None of the cube control logic was borrowed from another source. However, parts of the VGA FSM and supporting files were adapted from material provided by Peter Jamieson. These files are labeled “source” on GitHub, and any reused code is clearly marked.
+
+
+Also Contributing to this project Harsha-Paladugu 
